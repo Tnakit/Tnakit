@@ -1,6 +1,6 @@
 <!-- แทนที่ข้อความใน [วงเล็บ] ด้วยข้อมูลของคุณ -->
 
-# [ชื่อ–นามสกุล]
+Thanakrit Boonpit
 ### [ตำแหน่งงานหรือความเชี่ยวชาญ]
 
 Thanakrit Boonpit 
@@ -28,7 +28,7 @@ My name is thanakrit boonpit my nickname is namo im from Kasetsart Sriracha Camp
 - [เครื่องมือ วิธีการ หรือทีมที่ทำงานร่วมกัน]
 
 ### [ตำแหน่งงานก่อนหน้า] · [ชื่อองค์กร]
-*this my first job in my life
+*this my first job in my life                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 
 - [ผลงานหรือความรับผิดชอบที่เกี่ยวข้อง]
 - [ผลลัพธ์ที่วัดได้ หากมี]
